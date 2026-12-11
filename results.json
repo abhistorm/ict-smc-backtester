@@ -1,0 +1,17 @@
+{
+  "fvgs": 810,
+  "order_blocks": 163,
+  "shifts": 201,
+  "trades": 110,
+  "wins": 41,
+  "losses": 69,
+  "win_rate_pct": 37.27,
+  "profit_factor": 1.188,
+  "expectancy_r": 0.118,
+  "total_r": 13.0,
+  "max_drawdown_pct": -14.98,
+  "max_consecutive_losses": 9,
+  "start_equity": 10000.0,
+  "final_equity": 11257.33,
+  "return_pct": 12.57
+}
